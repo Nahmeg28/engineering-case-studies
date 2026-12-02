@@ -4,7 +4,7 @@
 
 ## Context
 
-HuluBeje's Flutter web build runs inside partner super-apps' built-in browsers. The mini-app framework and its bridge pattern were built by the previous senior developer. My Bank of Abyssinia work was two pieces: **bank-validated single sign-on that fails closed** with a clear reason for each failure, and the location fix below. We tested both with the bank's team inside their app.
+HuluBeje's Flutter web build runs inside partner super-apps' built-in browsers. The mini-app framework and its bridge pattern were already in place when I started on it. My Bank of Abyssinia work was two pieces: **bank-validated single sign-on that fails closed** with a clear reason for each failure, and the location fix below. We tested both with the bank's team inside their app.
 
 ## How the bridge works
 

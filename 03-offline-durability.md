@@ -1,7 +1,7 @@
 # "Saved" should mean saved: offline mode that survives power cuts and a flaky server
 
 **App:** CNDroid POS, a Flutter point-of-sale on Android fiscal devices
-**My role:** only developer on the app, then part-time lead. I designed and built everything described here (releases 2.0.49 – 2.0.54).
+**My role:** main developer on the app, then part-time lead. I designed and built everything described here (releases 2.0.49 – 2.0.54).
 **Scale:** offline and LAN modes keep 200+ restaurants and 350+ distributors selling when the ERP is unreachable
 
 Case study [01](01-offline-lan-pos.md) covers the branch-wide LAN mode. This one goes one level down: the storage and mode-switching layer that every offline till depends on.

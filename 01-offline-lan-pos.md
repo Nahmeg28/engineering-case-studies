@@ -1,7 +1,7 @@
 # Selling through outages: offline and LAN mode for a production POS
 
 **App:** CNDroid POS, a Flutter point-of-sale running on certified Android fiscal devices
-**My role:** only developer on the app (Dec 2025 – Jul 2026), then part-time lead (Jul – Oct 2026)
+**My role:** main developer on the app (Dec 2025 – Jul 2026), then part-time lead (Jul – Oct 2026)
 **Scale:** used by 200+ restaurants and 350+ distributors on offline and LAN modes, within an ecosystem of 700+ businesses
 
 ---

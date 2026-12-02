@@ -12,7 +12,7 @@ The production code belongs to my employer and stays private. This page lists fe
 
 ## CNDroid POS, releases 2.0.42 – 2.0.54
 
-A Flutter point-of-sale on Android fiscal devices. From December 2025 I was its only developer, and from July 2026 its part-time lead.
+A Flutter point-of-sale on Android fiscal devices. From December 2025 I was its main developer, and from July 2026 its part-time lead.
 
 **At a glance (Dec 2025 – Oct 2026)**
 - **263 of the 285 commits** in releases 2.0.41 – 2.0.54 are mine.
@@ -45,7 +45,7 @@ A Flutter point-of-sale on Android fiscal devices. From December 2025 I was its 
 
 ## HuluBeje (consumer super-app)
 
-A Flutter app for ordering food, booking cinema and more, with 60K+ downloads on Google Play and the App Store. It also runs as a mini-app inside telebirr and Bank of Abyssinia's app. After the senior developer left, I was the main contributor and put out five releases (2.0.11+138 to 2.1.7+145, March – April 2026).
+A Flutter app for ordering food, booking cinema and more, with 60K+ downloads on Google Play and the App Store. It also runs as a mini-app inside telebirr and Bank of Abyssinia's app. In March and April 2026 I was its main contributor.
 
 **At a glance (Aug 2025 – Apr 2026):** 81 commits under my name. The mini-app framework, the telebirr integration and the payment flow were built by others before me.
 
@@ -63,7 +63,7 @@ A Flutter app for ordering food, booking cinema and more, with 60K+ downloads on
 
 ## HuluBeje Delivery (driver app)
 
-A Flutter app for delivery drivers, first built in 2023. I extended it from November 2025 and was its primary contributor after the senior developer left.
+A Flutter app for delivery drivers, first built in 2023. I extended it from November 2025 and became its primary contributor.
 
 **At a glance (Nov 2025 – Apr 2026):** 26 of the 31 non-merge commits in that window are mine, and about 29% of the app's current code.
 

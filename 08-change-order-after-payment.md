@@ -66,7 +66,7 @@ flowchart TD
 
 - Paid customers can switch between dine-in, pickup and delivery, or change a delivery address, without calling the restaurant.
 - Extra charges are priced by the server and paid in the app; free changes take one tap.
-- Shipped in 2.0.11+138 (March 2026), one of the five HuluBeje releases I put out after the senior developer left.
+- Shipped to production in March 2026.
 
 ## What I'd do next
 
